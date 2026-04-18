@@ -1,0 +1,6 @@
+{
+  "fleet": {
+    "number_of_vehicles": 25,
+    "vehicle_capacity": 200
+  }
+}
